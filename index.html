@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cutu's Valentines</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="welcomeScreen" class="welcome-overlay">
+      <div class="welcome-content">
+        <h1 id="typingText" class="fade-text">Welcome my Cutu</h1>
+        <p id="subText" class="fade-text-sub">This little corner of the world is ours</p>
+        <button class="btn-open" onclick="enterWebsite()">
+          Click Here for a Surprise
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-fixed"></div>
+    <div class="star-overlay"></div>
+
+    <main id="mainContent" class="hidden-content">
+      <section class="hero active">
+        <div class="hero-content">
+          <h1>Us, in Time.</h1>
+          <p class="subtitle">
+            I'm grateful for every moment spent with you
+          </p>
+
+          <div class="timer-wrapper">
+            <div class="time-segment">
+              <span id="days">00</span>
+              <span class="label">Days</span>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-segment">
+              <span id="hours">00</span>
+              <span class="label">Hours</span>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-segment">
+              <span id="minutes">00</span>
+              <span class="label">Mins</span>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-segment">
+              <span id="seconds">00</span>
+              <span class="label">Sec</span>
+            </div>
+          </div>
+
+          <button
+            onclick="scrollToSection('playlist')"
+            class="scroll-indicator"
+            aria-label="Scroll Down"
+          >
+            <i class="fas fa-arrow-down"></i>
+          </button>
+        </div>
+      </section>
+
+      <section id="playlist" class="section">
+        <div class="section-header reveal">
+          <h2>Our Favorite Songs</h2>
+          <p>For romantic dances to chill vibes</p>
+        </div>
+
+        <div class="track-list reveal">
+          <div
+            id="track-perfect"
+            class="track-item"
+            onclick="playSong('perfect')"
+          >
+            <div class="track-icon"><i class="fas fa-play"></i></div>
+            <div class="track-info">
+              <h3>Perfect</h3>
+              <p>Ed Sheeran</p>
+            </div>
+            <div class="track-duration">4:23</div>
+          </div>
+
+          <div
+            id="track-thousand"
+            class="track-item"
+            onclick="playSong('thousand')"
+          >
+            <div class="track-icon"><i class="fas fa-play"></i></div>
+            <div class="track-info">
+              <h3>A Thousand Years</h3>
+              <p>Christina Perri</p>
+            </div>
+            <div class="track-duration">4:45</div>
+          </div>
+
+          <div
+            id="track-allofme"
+            class="track-item"
+            onclick="playSong('allofme')"
+          >
+            <div class="track-icon"><i class="fas fa-play"></i></div>
+            <div class="track-info">
+              <h3>Paiso aa</h3>
+              <p>Some Sindhi Legend</p>
+            </div>
+            <div class="track-duration">4:29</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="stories" class="section">
+        <div class="section-header reveal">
+          <h2>Traces of Our Story</h2>
+          <p>
+            From the first "Meow" to the "Kaisa Kamina hai tu", we have come a long way, and a long way to go
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-box left reveal">
+            <div class="date-badge">24 Aug 2025</div>
+            <div class="box-content">
+              <h3><i class="fas fa-comments"></i> The First Meet</h3>
+              <p>
+                How could I ever forget that Navratna wali SoBo Laveena Bhatia 💅
+				Sassy, classy, proper in every way. Graceful, confident, and effortlessly pretty.
+				The kind of presence that makes time slow down and makes you think, yeah… this is different.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box right reveal">
+            <div class="date-badge">07 Sept 2025</div>
+            <div class="box-content">
+              <h3><i class="fas fa-coffee"></i> The First Date</h3>
+              <p>
+                Maria’s Café. That day I got to know you a little better, a little deeper.
+				And the moment you froze after seeing a cat… adorable.
+				I knew right then, you were cute in ways you did not even realize.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box left reveal">
+            <div class="date-badge">12 Oct 2025</div>
+            <div class="box-content">
+              <h3><i class="fas fa-moon"></i> Our First Full Date Together</h3>
+              <p>
+                From solving mysteries to escaping the Bhangar Room, my cutu really has it all.
+				The momos were fire, but not as hot as you 😉
+				And that kiss…
+				That was the moment I learned how a single kiss can say what words never could.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box right reveal">
+            <div class="date-badge">15 Nov 2025</div>
+            <div class="box-content">
+              <h3><i class="fas fa-heart"></i> Our Special Day — November 15, 2025</h3>
+              <p>
+                No more “me” or “you.”
+				From this day on, it became us.
+				A promise to choose each other, to care, to fight, to laugh, to grow.
+				To hold hands on good days and hold each other tighter on the bad ones.
+				The day our hearts officially signed a lifelong contract 💍
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box left reveal">
+            <div class="date-badge">31 Dec 2025</div>
+            <div class="box-content">
+              <h3>
+                <i class="fas fa-plane-departure"></i> Our First Trip
+              </h3>
+              <p>
+				31st, at your favorite Pimpi.
+				The long drive, the cozy stay, the leopard 😉 — every detail felt unreal.
+				It was perfect.
+				You were perfect.
+				I have never been that happy before, and I still can’t get over that day.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-box right reveal">
+            <div class="date-badge">14 Feb 2025</div>
+            <div class="box-content">
+              <h3><i class="fas fa-gift"></i> Onward to Forever and Beyond</h3>
+              <p>
+				So many milestones left to conquer.
+				So many laughs waiting to happen.
+				So many memories yet to be made.
+				Counting down to November, cutu.
+				I cannot wait for the day I finally call you my wife ❤️
+				Happy Valentines Day my Cutu!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header reveal">
+          <h2>A few moments I cherish</h2>
+        </div>
+        <div class="gallery-container reveal">
+          <div class="polaroid rotate-left">
+            <img
+              src="1.jpeg"
+              alt="Foto 1"
+            />
+            <div class="caption">Does this pic need a caption?</div>
+          </div>
+          <div class="polaroid rotate-right">
+            <img
+              src="2.jpeg"
+              alt="Foto 2"
+            />
+            <div class="caption">Haaye that reaction❤️</div>
+          </div>
+          <div class="polaroid rotate-left">
+            <img
+              src="3.jpeg"
+              alt="Foto 3"
+            />
+            <div class="caption">Me with my forever home</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section closing-section reveal">
+        <div class="closing-content">
+          <h2 class="gradient-text-big">
+            And with you, my favorite chapter <br />is still being written.<br /><span
+              class="highlight-pink"
+              >Thank you for everything Cutu</span
+            >
+          </h2>
+
+          <div class="glow-box">
+            <i
+              class="fas fa-heart heart-beat"
+              id="loveIcon"
+              onclick="createHeartShower()"
+            ></i>
+            <p>
+              Thank you for signing up for a lifetime of my annoyance<br>
+			  Happy Valentines Day my Sunshine
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>Dill se banaya hai, only for you</p>
+      </footer>
+    </main>
+
+    <div class="music-floater" id="playerBar">
+      <div class="floater-info">
+        <div class="equalizer"><span></span><span></span><span></span></div>
+        <span id="currentSongTitle" class="song-title">Tum Se...</span>
+      </div>
+      <button
+        onclick="toggleMusic()"
+        class="btn-control"
+        aria-label="Play Music"
+      >
+        <i class="fas fa-play" id="mainPlayIcon"></i>
+      </button>
+    </div>
+
+    <audio id="myAudio" loop>
+      <source src="myAudio/lagu-kotainitaksamatanpamu.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
